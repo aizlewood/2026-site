@@ -117,12 +117,14 @@
         <?php foreach($carouselCards as $card): ?>
             <?php if($card['type'] === 'service'): ?>
             <article class="service-card services-carousel__card services-carousel__card--service">
+                <?php snippet('services-card-motif', array('cardPage' => $card['page'])) ?>
                 <h2><?= $card['page']->title()->html() ?></h2>
                 <div class="text service-copy"><?= function_exists('render_rich_text') ? render_rich_text($card['page']->text(), $card['page']) : $card['page']->text()->kirbytext() ?></div>
             </article>
             <?php else: ?>
             <article class="service-card services-carousel__card services-carousel__card--capability">
                 <a class="services-carousel__card-link" href="<?= $card['page']->url() ?>">
+                    <?php snippet('services-card-motif', array('cardPage' => $card['page'])) ?>
                     <h2><?= $card['page']->title()->html() ?></h2>
                     <?php if($card['page']->text()->isNotEmpty()): ?>
                     <p class="services-carousel__card-lede"><?= $card['page']->text()->excerpt(180) ?></p>
