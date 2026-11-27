@@ -2,7 +2,11 @@ Title: Home
 
 ----
 
-Text:
+Heroheadline: I BUILD teams build clear, usable digital products, and grow the design capability needed to sustain them.
+
+----
+
+Text: 
 
 <h1>Jonathan Aizlewood <img class="home-title-avatar" src="/assets/images/jra-2024.jpeg" alt="Jonathan Aizlewood portrait"></h1>
 <h2>Director of Product Design</h2>
@@ -42,3 +46,11 @@ Text:
     <p>(more content here)</p>
   </article>
 </section>
+
+----
+
+Badge: 
+
+----
+
+Feeddate: 

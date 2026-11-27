@@ -2,6 +2,10 @@
 <?php
 $stylesheetPath = kirby()->roots()->assets() . DS . 'css' . DS . 'site-2026-rebuild.css';
 $stylesheetVersion = is_file($stylesheetPath) ? filemtime($stylesheetPath) : time();
+$homeHeroHeadline = trim((string)$page->heroheadline()->value());
+if ($homeHeroHeadline === '') {
+  $homeHeroHeadline = 'I help teams build clear, usable digital products, and grow the design capability needed to sustain them.';
+}
 ?>
 <html lang="<?= $site->language() ? $site->language()->code() : 'en' ?>">
 <head>
@@ -33,7 +37,7 @@ $stylesheetVersion = is_file($stylesheetPath) ? filemtime($stylesheetPath) : tim
         <?php snippet('logo') ?>
       </a>
     </div>
-    <h1 class="hero__headline">I help teams build clear, usable digital products, and grow the design capability needed to sustain them.</h1>
+    <h1 class="hero__headline"><?= html($homeHeroHeadline) ?></h1>
       <div class="hero__more">
         <img src="<?= url('assets/images/jra-avatar-sm.jpg') ?>" alt="" width="150" height="150" loading="lazy" decoding="async">
         <a href="<?= url('is') ?>" data-hover-tone="identity">Who I am</a>

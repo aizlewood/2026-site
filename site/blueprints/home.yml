@@ -9,6 +9,10 @@ fields:
     label: Title
     type: text
 
+  heroheadline:
+    label: Homepage headline
+    type: text
+
   badge:
     label: Content type badge
     type: select
